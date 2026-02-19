@@ -1,0 +1,128 @@
+<html lang="en"><head>
+		<meta charset="UTF-8">
+		<link rel="icon" href="./app.ico">
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<meta property="og:title" content="Terrarium">
+		<meta property="og:description" content="Terraria port for WebAssembly. Play Terraria online in the browser.">
+		<meta name="description" content="Terraria port for WebAssembly. Play Terraria online in the browser.">
+		<link rel="canonical" href="https://terraria.mercurywork.shop">
+		<title>Terrarium</title>
+		<script src="/mux/index.js" defer=""></script>
+		<script src="/ep/index.js" defer=""></script>
+		<script type="module" crossorigin="" src="./assets/index.js"></script>
+		<link rel="stylesheet" crossorigin="" href="./assets/index.css">
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-7JPJ866MG9"></script>
+      <script>window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", "G-7JPJ866MG9");</script>
+<script src="//js.rev.iq/creativechurchnetwork.com"></script>
+<style>.SimpleDownload-jb5a {
+		/* hacky */
+} @scope (.SimpleDownload-jb5a) to (:not(.SimpleDownload-jb5a).dlcomponent *) { .center svg { transform: translateY(15%); } } </style><style>.Splash-t09p {
+		position: relative;
+
+} @scope (.Splash-t09p) to (:not(.Splash-t09p).dlcomponent *) { .splash, .blur, .main { position: absolute; width: 100%; height: 100%; top: 0px; left: 0px; }.splash { object-fit: cover; z-index: 1; }.blur { backdrop-filter: blur(0.5vw); z-index: 2; }.main { display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 3; padding-bottom: 5em; }.container { backdrop-filter: blur(0.5vw); width: min(50rem, 100%); flex: 1 1 0%; margin: 0px 1rem; padding: 1em; font-size: 18pt; color: var(--fg); display: flex; flex-direction: column; gap: 0.5rem; }.logo { display: flex; justify-content: center; } } </style><style>.Logo-lhf4 {
+		display: flex;
+		align-items: center;
+		font-size: 1.5rem;
+
+		font-family: Andy Bold;
+
+} @scope (.Logo-lhf4) to (:not(.Logo-lhf4).dlcomponent *) { img { image-rendering: pixelated; width: 3rem; height: 3rem; }.extras { align-self: start; padding: 0.25rem 0px; font-size: 1rem; color: var(--fg6); display: flex; flex-direction: column; justify-content: space-between; } } </style><style>.Button-ps9x {
+} @scope (.Button-ps9x) to (:not(.Button-ps9x).dlcomponent *) { button { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; padding: 0.5rem; transition: background 0.25s; font-family: var(--font-body); cursor: pointer; font-size: 13pt; }button.icon-full svg, button.icon-left svg { width: 1.5rem; height: 1.5rem; }button.icon-full { }button.icon-left { gap: 0.25rem; }button.type-primary { background: var(--bg); color: var(--fg); }button.type-normal { background: var(--bg); color: var(--fg); }button.type-listitem { background: transparent; color: var(--fg); border-radius: 0.5rem; }button.type-listaction { background: var(--bg); color: var(--fg); }button.type-primary:not(:disabled):hover { background: color-mix(in srgb, var(--bg) 95%, white); }button.type-primary:not(:disabled):active { background: color-mix(in srgb, var(--bg) 95%, white); }button.type-normal:not(:disabled):hover { background: var(--surface2); }button.type-normal:not(:disabled):active { background: var(--surface3); }button.type-listitem:not(:disabled):hover { background: var(--surface1); }button.type-listitem:not(:disabled):active { background: var(--surface2); }button.type-listaction:not(:disabled):hover { background: var(--surface3); }button.type-listaction:not(:disabled):active { background: var(--surface4); }button:disabled { background: var(--surface0); cursor: not-allowed; } } </style><style>.TopBar-1396 {
+		padding: 0.5em;
+
+		display: flex;
+		align-items: stretch;
+		gap: 0.5rem;
+
+} @scope (.TopBar-1396) to (:not(.TopBar-1396).dlcomponent *) { .group { display: flex; align-items: center; gap: 1rem; }.expand { flex: 1 1 0%; }@media (max-width: 750px) {
+  & { flex-direction: column; }
+  .group { justify-content: space-evenly; }
+} } </style><style>.GameView-odxh {
+		aspect-ratio: 16 / 9;
+		user-select: none;
+		display: grid;
+		grid-template-areas: "overlay";
+		max-height: 90rem;
+
+} @scope (.GameView-odxh) to (:not(.GameView-odxh).dlcomponent *) { div, canvas { grid-area: overlay; width: 100%; height: 100%; }div.started, canvas.stopped { display: none; }div { font-size: 2rem; font-weight: 570; display: flex; flex-direction: column; align-items: center; justify-content: center; }canvas:fullscreen { border: none; border-radius: 0px; background: black; } } </style><style>.LogView-z2yu {
+		height: 16rem;
+		overflow: scroll;
+		padding: 1em;
+		background: var(--bg);
+
+		font-family: var(--font-mono);
+
+} @scope (.LogView-z2yu) to (:not(.LogView-z2yu).dlcomponent *) {  } .LogView-z2yu::-webkit-scrollbar { display: none; }</style><style>.OpfsExplorer-7u9w {
+		display: flex;
+		flex-direction: column;
+		gap: 1em;
+  min-height: min(44rem, 90vh);
+
+} @scope (.OpfsExplorer-7u9w) to (:not(.OpfsExplorer-7u9w).dlcomponent *) { .path { display: flex; align-items: center; gap: 0.5rem; margin: 0px 0.5rem; }.path h3 { font-family: var(--font-mono); margin: 0px; }.entries { display: flex; flex-direction: column; gap: 0.5em; }.entry { display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); }.entry > svg { width: 1.5rem; height: 1.5rem; }.editor { display: flex; flex-direction: column; gap: 0.5em; }.editor .controls { display: flex; gap: 0.5em; align-items: center; }.editor .controls .name { font-family: var(--font-mono); }.editor textarea { min-height: 16rem; background: var(--bg-sub); color: var(--fg); border: 2px solid var(--surface4); border-radius: 0.5rem; }.expand { flex: 1 1 0%; }.hidden { visibility: hidden; }.archive { display: flex; flex-direction: row; gap: 0.5em; }.archive > * { flex-grow: 1; } } </style><style>.Dialog-n3a8 {
+		display: flex;
+		flex-direction: column;
+		gap: 0.8rem;
+
+		background: var(--bg);
+		color: var(--fg);
+		border: 1.25px solid var(--surface3);
+		border-radius: 1.5rem;
+
+		width: min(40rem, 100%);
+		min-height: min(50rem, 100%);
+		max-height: min(50rem, 100%);
+
+		position: fixed;
+		inset: 0;
+		opacity: 0;
+
+		scale: .9;
+    transform: rotate3d(1, 0, 0, -20deg);
+    filter: brightness(1.5);
+
+		pointer-events: none;
+		transition: opacity 0.25s, transform 0.175s, filter 0.2s, scale 0.2s, background 0.1s, border-color 0.1s;
+    transition-timing-function: ease;
+    transition-delay: 0.05s, 0.05s, 0.05s, 0.05s;
+    transform-origin: 50% 0%;
+    perspective: 1250px;
+
+} @scope (.Dialog-n3a8) to (:not(.Dialog-n3a8).dlcomponent *) { &[open] { opacity: 1; transform: rotate3d(1, 0, 0, 0deg); filter: brightness(1); transition-delay: 0.05s, 0.05s, 0.05s, 0.2s; pointer-events: auto; }&[open]::backdrop { background: rgba(32, 28, 28, 0.35); }&::backdrop { background: rgba(32, 28, 28, 0); transition: background 0.2s; }.header { display: flex; gap: 0.5rem; align-items: center; border-bottom: 1.8px solid var(--surface2); transition: border-color 0.1s; padding-bottom: 0.5rem; user-select: none; }.header h2 { margin: 0px; }.children { overflow: hidden scroll; scrollbar-width: none; scrollbar-color: transparent transparent; }.expand { flex: 1 1 0%; } } </style><style>.BottomBar-8eip {
+		background: var(--bg);
+		border-top: 2px solid var(--surface1);
+		padding: 0.5rem;
+		font-size: 0.8rem;
+
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+
+} @scope (.BottomBar-8eip) to (:not(.BottomBar-8eip).dlcomponent *) { span { text-align: center; }@media (max-width: 750px) {
+  & { flex-direction: column; gap: 0.5rem; }
+} } </style><style>.Main-tmp8 {
+		width: 100%;
+		height: 100%;
+		background: url(backdrop.png);
+		color: var(--fg);
+
+		display: flex;
+		flex-direction: column;
+		overflow: scroll;
+
+} @scope (.Main-tmp8) to (:not(.Main-tmp8).dlcomponent *) { .main { flex: 1 1 0%; display: flex; flex-direction: column; padding: 1rem 0px; gap: 1em; margin: auto; width: min(1300px, 100% - 2rem); }.main h2 { margin: 0px; } } </style><style>.App-01a9 {
+		position: relative;
+
+} @scope (.App-01a9) to (:not(.App-01a9).dlcomponent *) { div { position: absolute; width: 100%; height: 100%; top: 0px; left: 0px; }#splash { z-index: 1; } } @keyframes fadeout { 
+  0% { opacity: 1; scale: 1; }
+  100% { opacity: 0; scale: 1.2; }
+}</style></head>
+	<body>
+		<div class="dark App-01a9 dlcomponent" id="app" data-component="App"><div id="splash"><div class="Splash-t09p dlcomponent" data-component="Splash"><img class="splash" src="/backdrop.png"><div class="blur"></div><div class="main"><img src="logo.png"><div class="container tcontainer"><div class="step SimpleDownload-jb5a dlcomponent" data-component="SimpleDownload"><p class="center">Downloading game assets...</p><p class="center" style="color: var(--warning)">Warning: The first load will take around 5-10 minutes.</p><p class="center">10/31 parts downloaded</p></div></div></div></div></div><div id="main"><div class="Main-tmp8 dlcomponent" data-component="Main"><div class="TopBar-1396 dlcomponent" data-component="TopBar"><div class="group"><div class="Logo-lhf4 dlcomponent" data-component="Logo"><img src="app.ico"><span>terrarium</span><div class="extras"><span>v1.4.0.0</span></div></div></div><div class="expand"></div><div class="group"><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h6l2 2h8q.825 0 1.413.588T22 8H4v10l2.4-8h17.1l-2.575 8.575q-.2.65-.737 1.038T19 20z"></path></svg></button></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined" disabled="true"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M3 21v-5h2v3h3v2zm13 0v-2h3v-3h2v5zM3 8V3h5v2H5v3zm16 0V5h-3V3h5v5z"></path></svg></button></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-left type-primary undefined" disabled="true"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M8 19V5l11 7z"></path></svg>Play</button></div></div></div><div class="main"><div class="tcontainer GameView-odxh dlcomponent" data-component="GameView"><div class="stopped">Game not running.</div><canvas class="canvas stopped" id="canvas"></canvas></div><div class="tcontainer LogView-z2yu dlcomponent" data-component="LogView"><div style="color: var(--fg6);">[2026-02-19T22:09:11.984Z]: initializing dotnet</div><div style="color: var(--error);">[2026-02-19T22:09:12.999Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.003Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.004Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.004Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.005Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.005Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.005Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.006Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.006Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.007Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.007Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.008Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.009Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.009Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.009Z]: worker sent an error! undefined:undefined: undefined</div><div style="color: var(--error);">[2026-02-19T22:09:13.010Z]: worker sent an error! undefined:undefined: undefined</div></div></div><dialog class="component-dialog Dialog-n3a8 dlcomponent" data-component="Dialog"><div class="header"><h2>File System</h2><div class="expand"></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined" title="Close"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M6.4 19L5 17.6l5.6-5.6L5 6.4L6.4 5l5.6 5.6L17.6 5L19 6.4L13.4 12l5.6 5.6l-1.4 1.4l-5.6-5.6z"></path></svg></button></div></div><div class="children"><div class="OpfsExplorer-7u9w dlcomponent" data-component="OpfsExplorer"><div class="path"><h3>Root Directory</h3><div class="expand"></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined" title="Upload File"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M11 19h2v-4.175l1.6 1.6L16 15l-4-4l-4 4l1.425 1.4L11 14.825zm-5 3q-.825 0-1.412-.587T4 20V4q0-.825.588-1.412T6 2h8l6 6v12q0 .825-.587 1.413T18 22zm7-13h5l-5-5z"></path></svg></button></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined" title="Upload Folder"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h6l2 2h8q.825 0 1.413.588T22 8v10q0 .825-.587 1.413T20 20zm7-3h2v-4.2l1.6 1.6L16 13l-4-4l-4 4l1.4 1.4l1.6-1.6z"></path></svg></button></div></div><div class="entries"><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-none type-listitem entry"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M4 20q-.825 0-1.412-.587T2 18V6q0-.825.588-1.412T4 4h6l2 2h8q.825 0 1.413.588T22 8v10q0 .825-.587 1.413T20 20z"></path></svg><span>remote</span><div class="expand"></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-listaction hidden" title="Download File"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="m12 16l-5-5l1.4-1.45l2.6 2.6V4h2v8.15l2.6-2.6L17 11zm-6 4q-.825 0-1.412-.587T4 18v-3h2v3h12v-3h2v3q0 .825-.587 1.413T18 20z"></path></svg></button></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-listaction " title="Delete File"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M7 21q-.825 0-1.412-.587T5 19V6H4V4h5V3h6v1h5v2h-1v13q0 .825-.587 1.413T17 21zm2-4h2V8H9zm4 0h2V8h-2z"></path></svg></button></div></button></div></div><div style="flex-grow: 1;"></div><div class="archive"><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="m12 10l-4 4l1.4 1.4l1.6-1.6V18h2v-4.2l1.6 1.6L16 14zM5 21q-.825 0-1.412-.587T3 19V6.525q0-.35.113-.675t.337-.6L4.7 3.725q.275-.35.687-.538T6.25 3h11.5q.45 0 .863.188t.687.537l1.25 1.525q.225.275.338.6t.112.675V19q0 .825-.587 1.413T19 21zm.4-15h13.2l-.85-1H6.25z"></path></svg> Upload Folder Archive</button></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="m12 18l4-4l-1.4-1.4l-1.6 1.6V10h-2v4.2l-1.6-1.6L8 14zm-7 3q-.825 0-1.412-.587T3 19V6.525q0-.35.113-.675t.337-.6L4.7 3.725q.275-.35.687-.538T6.25 3h11.5q.45 0 .863.188t.687.537l1.25 1.525q.225.275.338.6t.112.675V19q0 .825-.587 1.413T19 21zm.4-15h13.2l-.85-1H6.25z"></path></svg> Download Folder Archive</button></div></div></div></div></dialog><dialog class="component-dialog Dialog-n3a8 dlcomponent" data-component="Dialog"><div class="header"><h2>Achievements</h2><div class="expand"></div><div class="Button-ps9x" data-component="Button"><button class="tcontainer icon-full type-normal undefined" title="Close"><svg class="component-icon undefined" width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-component="Icon"><path fill="currentColor" d="M6.4 19L5 17.6l5.6-5.6L5 6.4L6.4 5l5.6 5.6L17.6 5L19 6.4L13.4 12l5.6 5.6l-1.4 1.4l-5.6-5.6z"></path></svg></button></div></div><div class="children"></div></dialog><div class="BottomBar-8eip dlcomponent" data-component="BottomBar"><span>Ported by <a class="component-link dlcomponent" href="https://github.com/velzie" target="_blank" data-component="Link">velzie</a>. Auto-load by slqnt.</span><span>All game assets and code belong to <a class="component-link dlcomponent" href="https://re-logic.com/" target="_blank" data-component="Link">Re-Logic</a> All rights reserved.</span></div></div></div></div>
+	<div data-ad="video">
+<script>(function(){var m=/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);if(!m)return;var r=document.querySelector(".q-rail-ads");if(r)r.remove();var v=document.querySelector('[data-ad="video"]');if(v)v.remove();setTimeout(function(){var d=document.createElement("div");d.setAttribute("data-ad","video");document.body.appendChild(d)},30000)})();</script>
+
+
+</div></body></html>
